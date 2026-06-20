@@ -1,0 +1,32 @@
+{
+  "switch": {
+    "runs": 7,
+    "bytecodes": 160000000,
+    "branches_modelados": 460000000,
+    "final_mem0": 25,
+    "final_top": 25,
+    "checksum": 1000000000,
+    "elapsed_s_mean": 0.21,
+    "elapsed_s_std": 0.0,
+    "user_s_mean": 0.20857142857142857,
+    "user_s_std": 0.0037796447300922653,
+    "rss_kb_mean": 1431.4285714285713,
+    "rss_kb_std": 1.511857892036909,
+    "binary_size_bytes": 16280
+  },
+  "threading": {
+    "runs": 7,
+    "bytecodes": 160000000,
+    "branches_modelados": 160000000,
+    "final_mem0": 25,
+    "final_top": 25,
+    "checksum": 1000000000,
+    "elapsed_s_mean": 0.15428571428571428,
+    "elapsed_s_std": 0.00786795792469444,
+    "user_s_mean": 0.15285714285714286,
+    "user_s_std": 0.00951189731211342,
+    "rss_kb_mean": 1440,
+    "rss_kb_std": 22.978250586152114,
+    "binary_size_bytes": 16400
+  }
+}

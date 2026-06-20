@@ -1,0 +1,16 @@
+metric,value
+switch_bytecodes,8000
+switch_branches,23000
+thread_bytecodes,8000
+thread_branches,8000
+switch_dispatch_addr,0x00400514
+thread_table_base,0x10010874
+switch_add_addr,0x004005A0
+thread_add_addr,0x004006A0
+result_mem0,25
+result_top,25
+delta_branches,15000
+thread_jump_table_entries,6
+thread_jump_table_bytes,24
+switch_jump_table_bytes,0
+whole_program_mips_ic,321454
